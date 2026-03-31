@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "CharityRunBackend": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:52721;http://localhost:52722"
+    }
+  }
+}
